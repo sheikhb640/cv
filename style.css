@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    text-align: center;
+    margin: 10px 0;
+    margin-top: 30px;
+}
+.info{
+    text-align: center;
+}
+.info p{
+    margin: 5px 0;
+}
+.main{
+    /* border: 2px solid black; */
+    width: 85%;
+    margin: 0 auto;
+    text-align: justify;
+}
+.main h3{
+    background-color: #478835;
+    color: white;
+    margin: 15px 0;
+    text-align: center;
+}
+.skills{
+    font-weight: 20px;
+}
+.experience{
+    text-align: left;
+}
+.experience ul{
+    margin: 15px 25px;
+}
+.pro p{
+    margin:5px 30px;
+}
+.projects li{
+    margin-left: 20px;
+}
+
